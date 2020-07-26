@@ -14,10 +14,9 @@ This has subject and hashtags:
 
     https://example.com/cats/303.jpeg
 
-Subjects can be qualified by via URLs:
-    Awesome cat pictures!
+Subjects can be qualified by *via* URLs:
 
-    #cat #piano 
+    Awesome cat pictures!
 
     https://example.com/cats/303.jpeg via https://someblog.example.com/entry122345
 
